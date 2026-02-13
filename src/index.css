@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+/* ================= RESET ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= MOBILE APP BACKGROUND ================= */
+
+body {
+  background: #0b0d11;
+  color: #e6e6e6;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ================= APP CONTAINER ================= */
+
+.app-container {
+  max-width: 420px;        /* mobile width */
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 20px 18px 28px;
+}
+
+/* ================= HEADER ================= */
+
+.app-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  letter-spacing: 1px;
+  margin-bottom: 26px;
+  color: #ffffff;
+}
+
+/* ================= GRID ================= */
+
+.workout-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* =====================================================
+   MOBILE FITNESS CARDS
+   ===================================================== */
+
+.workout-card {
+  height: 125px;
+  padding: 18px;
+  border-radius: 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  transition: all 0.18s ease;
+
+  background: #141820;
+  border: 2px solid var(--accent);
+
+  box-shadow:
+    0 8px 24px rgba(0,0,0,0.85);
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---------- RANDOM INNER LINES ---------- */
+
+.workout-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      120deg,
+      transparent 0%,
+      transparent 70%,
+      var(--accent) 72%,
+      transparent 75%
+    ),
+    linear-gradient(
+      60deg,
+      transparent 0%,
+      transparent 55%,
+      var(--accent) 58%,
+      transparent 62%
+    ),
+    linear-gradient(
+      200deg,
+      transparent 0%,
+      transparent 40%,
+      var(--accent) 43%,
+      transparent 47%
+    );
+
+  opacity: 0.15;
+}
+
+/* ---------- TOP ACCENT ---------- */
+
+.workout-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10px;
+  right: 10px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 3px;
+  opacity: 0.9;
+}
+
+/* ---------- CONTENT ABOVE DECORATION ---------- */
+
+.workout-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- TAP EFFECT ---------- */
+
+.workout-card:active {
+  transform: scale(0.96);
+}
+
+/* ================= ICON ================= */
+
+.workout-icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+/* ================= TITLE ================= */
+
+.workout-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =====================================================
+   WORKOUT PAGE
+   ===================================================== */
+
+.exercise-section {
+  margin-bottom: 30px;
+}
+
+.exercise-section-title {
+  margin-bottom: 12px;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+/* List */
+
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Exercise item */
+
+.exercise-item {
+  background: #161b23;
+  padding: 16px 18px;
+  border-radius: 16px;
+
+  border-left: 5px solid #2a2f38;
+
+  font-size: 16px;
+  line-height: 1.3;
+
+  transition: all 0.2s ease;
+}
+
+/* Tap feedback */
+
+.exercise-item:active {
+  transform: scale(0.98);
+}
+
+/* ---------- COMPLETED ---------- */
+
+.exercise-item.completed {
+  background: #132c1f;
+  border-left: 5px solid #2ecc71;
+  color: #dfffe8;
+  text-decoration: line-through;
+}
+
+/* ---------- SKIPPED ---------- */
+
+.exercise-item.skipped {
+  background: #2c1313;
+  border-left: 5px solid #ff6b6b;
+  color: #ffdede;
+  text-decoration: line-through;
+}
+
+/* =====================================================
+   LINK INPUT
+   ===================================================== */
+
+.link-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #2a2f38;
+  background: #161b23;
+  color: white;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.link-input:focus {
+  outline: none;
+  border-color: #339af0;
+}
+
+/* Button */
+
+.open-link-btn {
+  width: 100%;
+  background: #2b6ef2;
+  border: none;
+  color: white;
+  padding: 14px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.open-link-btn:active {
+  transform: scale(0.97);
+}
+
+/* ================= BACK BUTTON ================= */
+
+.back-button {
+  margin-bottom: 18px;
+  background: #161b23;
+  border: none;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.back-button:active {
+  transform: scale(0.95);
+}
+
+/* ================= TABS ================= */
+
+.tabs {
+  display: flex;
+  background: #141820;
+  border-radius: 14px;
+  padding: 4px;
+  margin-bottom: 20px;
+}
+
+/* Base tab */
+
+.tab {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #aab0bb;
+  padding: 12px 0;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Active tab */
+
+.tab.active {
+  background: #1e2430;
+  color: #ffffff;
+
+  box-shadow:
+    0 4px 10px rgba(0,0,0,0.6);
+}
+
+/* Tap effect */
+
+.tab:active {
+  transform: scale(0.97);
+}
