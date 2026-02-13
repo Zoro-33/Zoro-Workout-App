@@ -1,0 +1,21 @@
+{
+  "name": "What today, Zoro?",
+  "short_name": "Zoro Workout",
+  "start_url": "/Zoro-Workout-App/",
+  "display": "standalone",
+  "background_color": "#0b0d11",
+  "theme_color": "#0b0d11",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/Zoro-Workout-App/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Zoro-Workout-App/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
